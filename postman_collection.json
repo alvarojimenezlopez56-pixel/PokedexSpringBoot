@@ -1,0 +1,83 @@
+{
+  "info": {
+    "name": "Pokedex API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Pokemon",
+      "item": [
+        {
+          "name": "Get All Pokemons",
+          "request": { "method": "GET", "url": "http://localhost:8080/api/pokemons" }
+        },
+        {
+          "name": "Get Pokemon by ID",
+          "request": { "method": "GET", "url": "http://localhost:8080/api/pokemons/1" }
+        },
+        {
+          "name": "Create Pokemon",
+          "request": { "method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": { "mode": "raw", "raw": "{\"nombre\":\"Bulbasaur\",\"tipo\":\"Planta\",\"nivel\":5}" }, "url": "http://localhost:8080/api/pokemons" }
+        },
+        {
+          "name": "Update Pokemon",
+          "request": { "method": "PUT", "header": [{"key": "Content-Type", "value": "application/json"}], "body": { "mode": "raw", "raw": "{\"nombre\":\"Pikachu\",\"tipo\":\"Eléctrico\",\"nivel\":26}" }, "url": "http://localhost:8080/api/pokemons/1" }
+        },
+        {
+          "name": "Delete Pokemon",
+          "request": { "method": "DELETE", "url": "http://localhost:8080/api/pokemons/1" }
+        }
+      ]
+    },
+    {
+      "name": "Entrenador",
+      "item": [
+        {
+          "name": "Get All Entrenadores",
+          "request": { "method": "GET", "url": "http://localhost:8080/api/entrenadores" }
+        },
+        {
+          "name": "Get Entrenador by ID",
+          "request": { "method": "GET", "url": "http://localhost:8080/api/entrenadores/1" }
+        },
+        {
+          "name": "Create Entrenador",
+          "request": { "method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": { "mode": "raw", "raw": "{\"nombre\":\"Brock\",\"edad\":15,\"medallas\":\"Roca\"}" }, "url": "http://localhost:8080/api/entrenadores" }
+        },
+        {
+          "name": "Update Entrenador",
+          "request": { "method": "PUT", "header": [{"key": "Content-Type", "value": "application/json"}], "body": { "mode": "raw", "raw": "{\"nombre\":\"Ash Ketchum\",\"edad\":11,\"medallas\":\"Roca, Cascada, Trueno\"}" }, "url": "http://localhost:8080/api/entrenadores/1" }
+        },
+        {
+          "name": "Delete Entrenador",
+          "request": { "method": "DELETE", "url": "http://localhost:8080/api/entrenadores/1" }
+        }
+      ]
+    },
+    {
+      "name": "Region",
+      "item": [
+        {
+          "name": "Get All Regiones",
+          "request": { "method": "GET", "url": "http://localhost:8080/api/regiones" }
+        },
+        {
+          "name": "Get Region by ID",
+          "request": { "method": "GET", "url": "http://localhost:8080/api/regiones/1" }
+        },
+        {
+          "name": "Create Region",
+          "request": { "method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": { "mode": "raw", "raw": "{\"nombre\":\"Hoenn\",\"clima\":\"Tropical\"}" }, "url": "http://localhost:8080/api/regiones" }
+        },
+        {
+          "name": "Update Region",
+          "request": { "method": "PUT", "header": [{"key": "Content-Type", "value": "application/json"}], "body": { "mode": "raw", "raw": "{\"nombre\":\"Kanto\",\"clima\":\"Cambiante\"}" }, "url": "http://localhost:8080/api/regiones/1" }
+        },
+        {
+          "name": "Delete Region",
+          "request": { "method": "DELETE", "url": "http://localhost:8080/api/regiones/1" }
+        }
+      ]
+    }
+  ]
+}
